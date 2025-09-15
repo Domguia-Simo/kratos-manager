@@ -3,7 +3,7 @@
 }
 
 .auth-header-container{
-    border-bottom:solid 1px grey;
+    border-bottom:solid 3px rgba(0,0,0,0.1);
     display: flex;
     justify-content: space-between;
     padding: 10px 20px;
