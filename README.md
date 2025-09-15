@@ -24,6 +24,10 @@
  ![](./screenshots/login.PNG)
  ![](./screenshots/otp.PNG)
  ![](./screenshots/dashboard.PNG)
+ ![](./screenshots/partner.PNG)
+ ![](./screenshots/add-partner.PNG)
+
+
 
  
 
