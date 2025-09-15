@@ -14,7 +14,7 @@ const OTP = () => {
         <React.Fragment>
             <div className="form-container">
                 <span className="title">Code OTP</span><br/>
-                <form action="">
+                <form action="" onSubmit={submit}>
                     <div className="otp-input-container">
                         <input type="text" maxLength={1} />
                         <input type="text"  maxLength={1}/>

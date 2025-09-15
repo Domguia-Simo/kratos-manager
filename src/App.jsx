@@ -4,6 +4,8 @@ import Index from './pages/auths/_index.jsx'
 import AuthLayout from './layouts/AuthLayouts.jsx'
 import OTP from './pages/auths/otp.jsx'
 import Login from './pages/auths/login.jsx'
+import DashboardLayout from './layouts/DashboardLayout.jsx'
+import Dashboard from './pages/dashboard/dashboard.jsx'
 
 
 function App() {
@@ -17,6 +19,12 @@ function App() {
           <Route index path='' element={<Index/>} />
           <Route index path='login' element={<Login/>} />
           <Route index path='otp' element={<OTP/>} />
+        </Route>
+
+        <Route path='/dashboard' element={<DashboardLayout/>}>
+          <Route index path='' element={<Dashboard/>} />
+          <Route index path='partner' element={<></>} />
+          <Route index path='transaction' element={<></>} />
 
         </Route>
 
