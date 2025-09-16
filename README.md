@@ -1,3 +1,12 @@
+### Screenshots of the app
+ ![](./screenshots/home.PNG)
+ ![](./screenshots/login.PNG)
+ ![](./screenshots/otp.PNG)
+ ![](./screenshots/dashboard.PNG)
+ ![](./screenshots/partner.PNG)
+ ![](./screenshots/add-partner.PNG)
+
+
 ### Kratos Financial Project
  Get started:
  1- Clone repo or download code
@@ -18,14 +27,6 @@
  - Partner selection
  - Adding partnership systems
  - Partner detail page
-
- ## Screenshots of the app
- ![](./screenshots/home.PNG)
- ![](./screenshots/login.PNG)
- ![](./screenshots/otp.PNG)
- ![](./screenshots/dashboard.PNG)
- ![](./screenshots/partner.PNG)
- ![](./screenshots/add-partner.PNG)
 
 
 
