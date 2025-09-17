@@ -22,12 +22,12 @@ const Partner = () => {
                 </center>
 
                 <div className="partner-option-container">
-                    <div className="partner-option">
+                    <div className="partner-option" onClick={()=>navigate('/dashboard/partner-detail')} >
                         <img src={travel} alt="" />
                         <button className="partner-btn">Kratos Travel</button>
                         <span>Automatiser le suivi et le reversement<br/> des recettes de voyage.</span>
                     </div>
-                    <div className="partner-option">
+                    <div className="partner-option" onClick={()=>navigate('/dashboard/partner-detail')}>
                         <img src={pay} alt="" />
                         <button className="partner-btn">K-Pay</button>
                         <span>Une plateforme unique pour gérer<br/>paiements et reversements</span>

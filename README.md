@@ -5,6 +5,10 @@
  ![](./screenshots/dashboard.PNG)
  ![](./screenshots/partner.PNG)
  ![](./screenshots/add-partner.PNG)
+ ![](./screenshots/transaction.PNG)
+ ![](./screenshots/partner-detail.PNG)
+ ![](./screenshots/payment-account.PNG)
+
 
 
 ### Kratos Financial Project

@@ -8,6 +8,9 @@ import DashboardLayout from './layouts/DashboardLayout.jsx'
 import Dashboard from './pages/dashboard/dashboard.jsx'
 import Partner from './pages/dashboard/partners.jsx'
 import AddPartner from './pages/dashboard/addPartner.jsx'
+import Transaction from './pages/dashboard/transaction.jsx'
+import PartnerDetail from './pages/dashboard/partnerDetail.jsx'
+import PaymentAccount from './pages/dashboard/paymentAccount.jsx'
 
 
 function App() {
@@ -27,8 +30,9 @@ function App() {
           <Route index path='' element={<Dashboard/>} />
           <Route index path='partner' element={<Partner/>} />
           <Route index path='add-partner' element={<AddPartner/>} />
-
-          <Route index path='transaction' element={<></>} />
+          <Route index path='partner-detail' element={<PartnerDetail/>} />
+          <Route index path='transaction' element={<Transaction/>} />
+          <Route index path='payment-account' element={<PaymentAccount/>} />
 
         </Route>
 
