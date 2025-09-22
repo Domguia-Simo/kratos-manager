@@ -61,7 +61,7 @@ const PartnerDetail = () => {
             <div style={{display:'flex' ,flexDirection:'column', gap:30 ,padding:20}}>
                 <div style={{display:'flex', alignItems:'center', justifyContent:'space-between'}}>
                     <span>back &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <b>Detail sur le partenaire</b></span>
-                    <span><button style={{backgroundColor:'orange'}} onClick={()=>navigate("/dashboard/payment-account")} >Effectuer un reversement</button></span>
+                    <span><button style={{backgroundColor:'orange'}} onClick={()=>navigate("/dashboard/payment-account")} >Compte de paiement</button></span>
                 </div>
 
                 <div style={{display:'flex', gap:20, justifyContent:'space-evenly'}}>

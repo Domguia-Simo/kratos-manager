@@ -16,6 +16,7 @@ import ChooseSubPartner from './pages/dashboard/partners/chooseSubPartner.jsx'
 import PartnerPayment from './pages/dashboard/partnerPayment.jsx'
 import PendingTransaction from './pages/dashboard/pendingTransactions.jsx'
 import ConsultTransaction from './pages/dashboard/consultTransaction.jsx'
+import ValidateTransaction from './pages/dashboard/validateTransaction.jsx'
 
 
 function App() {
@@ -45,6 +46,7 @@ function App() {
           <Route index path='transaction' element={<Transaction/>} />
           <Route index path='pending-transactions' element={<PendingTransaction/>} />
           <Route index path='transaction-consultation/:id' element={<ConsultTransaction/>} />
+          <Route index path='validate-transaction' element={<ValidateTransaction/>} />
 
 
           <Route index path='payment-account' element={<PaymentAccount/>} />

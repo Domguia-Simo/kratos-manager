@@ -1,6 +1,10 @@
 import React from "react";
 import stat from '../../assets/images/stat.png'
 import { useNavigate } from "react-router-dom";
+import img1 from '../../assets/images/card-img-1.png'
+import img2 from '../../assets/images/card-img-2.png'
+import db_icon from '../../assets/images/data_table.png'
+
 
 const trans = [
     {
@@ -164,14 +168,20 @@ const Dashboard = () => {
                     <div style={{display:'flex' ,justifyContent:'space-evenly'}}>
                         <div  onClick={()=>navigate('/dashboard/choose-partner')} style={{ color:'green',display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
                             <span>📰</span>
+                            {/* <span>1️⃣</span> */}
+
                             <span>Initier</span>
                         </div>
                         <div  onClick={()=>navigate('/dashboard/pending-transactions')} style={{display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
                             <span>📃</span>
+                            {/* <span>2️⃣</span> */}
+
                             <span>Ordonner</span>
                         </div>
-                        <div style={{display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
+                        <div  onClick={()=>navigate("/dashboard/validate-transaction")} style={{display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
                             <span>🏦</span>
+                            {/* <span>3️⃣</span> */}
+
                             <span>Valider</span>
                         </div>
                     </div>
@@ -200,9 +210,12 @@ const Dashboard = () => {
             <div className="middle-block">
                 <div className="main-card-container">
                     <div className="main-card">
-                        <div>
-                            <span>Total Transactions</span>
-                            <span>💾 135</span>
+                        <div >
+                            <div style={{display:'flex', flexDirection:'column'}}>
+                                <span>Total Transactions</span>
+                                <span style={{display:'flex', gap:'10px',alignItems:'center'}}><img  height={20} src={db_icon} alt="" /> <span>135</span></span>
+                            </div>
+                            <img src={img1} width={40} height={40} />
                         </div>
                         <div>
                             <span>8%</span>
@@ -211,8 +224,11 @@ const Dashboard = () => {
                     </div>
                     <div className="main-card">
                         <div>
-                            <span>Montant es recettes</span>
-                            <span>💾 1.000.000 XAF</span>
+                            <div style={{display:'flex', flexDirection:'column'}}> 
+                                <span>Montant es recettes</span>
+                                <span style={{display:'flex', gap:'10px',alignItems:'center'}}><img  height={20} src={db_icon} alt="" /> <span> 1.000.000 XAF</span></span>
+                            </div>
+                            <img src={img2} width={40} height={40} />
                         </div>
                         <div>
                             <span>8%</span>
@@ -221,8 +237,11 @@ const Dashboard = () => {
                     </div>
                     <div className="main-card">
                         <div>
-                            <span>Montant des Versement</span>
-                            <span>💾 500.000</span>
+                            <div style={{display:'flex', flexDirection:'column'}}>
+                                <span>Montant des Versement</span>
+                                <span style={{display:'flex', gap:'10px',alignItems:'center'}}><img  height={20} src={db_icon} alt="" /> <span> 500.000</span></span>
+                            </div>
+                            <img src={img2} width={40} height={40} />
                         </div>
                         <div>
                             <span>8%</span>

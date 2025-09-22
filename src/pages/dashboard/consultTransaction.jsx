@@ -131,7 +131,7 @@ const RejectionModal = ({open, setOpen}) => {
     return(
         <Modal open={open} onClose={()=>setOpen(false)}  showCloseIcon={false}>
             <div style={{padding:'0px 20px', fontSize:'large'}}>
-                <h3>Selectionner le motif du rejet</h3>
+                <h3><span style={{borderBottom:'solid 5px #10B981'}}>Selec</span>tionner le motif du rejet</h3>
                 <div style={{display:'flex', flexDirection:'column', gap:10}}>
                     <label htmlFor="si" style={{display:'flex', gap:5 ,cursor:'pointer'}}>
                         <input id="si" type="checkbox" />
