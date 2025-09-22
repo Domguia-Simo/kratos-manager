@@ -1,0 +1,99 @@
+.paymentContainer{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding: 50px;
+    /* border: solid 1px red; */
+    width: fit-content;
+    min-width: 800px;
+    margin: 0px auto;
+}
+
+.paymentLeft{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.paymentRight{
+    flex: 1;
+
+}
+
+.paymentRight form{
+    /* border: solid 1px red; */
+    display: flex;
+    flex: 1;
+    gap: 20px;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(0,0,0,0.05);
+    border-radius: 10px;
+}
+
+.paymentRight form input[type='text'],.paymentRight form input[type='number']{
+    padding: 10px;
+    border: solid 1px #10B981;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 300px;
+}
+
+.paymentMode{
+    padding: 7px 10px;
+    border-radius: 15px;
+    min-width: 300px;
+    border: solid 1px #10B981;
+    display: flex;
+    justify-content: space-between;
+}
+.paymentMode span{
+    padding: 5px 10px;
+    /* border: solid 1px red; */
+    font-size: small;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+
+.activeMode{
+    color: white;
+    background-color: #10B981;
+}
+
+.mobileOption{
+    display: flex;
+    gap: 50px;
+}
+
+.mobileOption label{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.mobileOption label img{
+    width: 50px;
+    height: 40px;
+}
+
+.btnContainer{
+    display: flex;
+    gap: 20px;
+}
+.btnContainer button{
+    min-width: 175px;
+    border-radius: 5px;
+}
+
+.cancel{
+    border: solid 1px #10B981;
+    color: #10B981;
+}
+
+.validate{
+    background-color: #10B981;
+    color: white;
+}

@@ -9,7 +9,7 @@ const ChooseSubPartner = () => {
 
     const navigate = useNavigate()
     const [searchParams, setSearchParams] = useSearchParams()
-console.log(searchParams);
+// console.log(searchParams);
 
     useEffect(()=>{
         // getting the subpartners of a partner
