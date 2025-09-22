@@ -1,8 +1,9 @@
 import React from "react";
-import '../../styles/partnerStyles.css'
-import travel from '../../assets/images/K-travel.png'
-import pay from '../../assets/images/K-pay.png'
+import '../../../styles/partnerStyles.css'
+import travel from '../../../assets/images/K-travel.png'
+import pay from '../../../assets/images/K-pay.png'
 import { useNavigate } from "react-router-dom";
+import back from '../../../assets/images/arrow_left_alt.png'
 
 
 const Partner = () => {
@@ -11,14 +12,15 @@ const Partner = () => {
 
     return(
         <React.Fragment>
-            <span style={{cursor:'pointer' ,padding:'40px'}} onClick={()=>navigate(-1)}>back</span>
+            {/* <span style={{cursor:'pointer' ,padding:'40px'}} onClick={()=>navigate(-1)}> <img src={back} alt="" /> </span> */}
             <div className="partner-body">
                 <center>
                     
                 <h3 style={{fontWeight:'bold'}}>
                     Quel <span style={{color:'white' ,backgroundColor:'#10B981'}}>système partenaire</span><br/> 
                     souhaitez-vous consulter ?
-                </h3><br/>
+                </h3>
+                {/* <br/> */}
                 </center>
 
                 <div className="partner-option-container">

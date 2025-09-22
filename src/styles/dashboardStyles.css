@@ -1,3 +1,8 @@
+@font-face {
+    font-family: 'nexa-heavy';
+    src: url('../assets/font/Nexa-Heavy.ttf');
+}
+
 .link-container{
     display: flex;
     gap: 10px;
@@ -11,7 +16,10 @@
     /* color: grey; */
     padding:5px 10px;
     border-radius: 15px;
-    font-weight: 100;
+    /* color: rgb(75,75,75); */
+    font-family:'Montserrat';
+    display: flex;
+    align-items: center;
 }
 
 .active-link{

@@ -6,11 +6,14 @@ import OTP from './pages/auths/otp.jsx'
 import Login from './pages/auths/login.jsx'
 import DashboardLayout from './layouts/DashboardLayout.jsx'
 import Dashboard from './pages/dashboard/dashboard.jsx'
-import Partner from './pages/dashboard/partners.jsx'
-import AddPartner from './pages/dashboard/addPartner.jsx'
+import Partner from './pages/dashboard/partners/partners.jsx'
+import AddPartner from './pages/dashboard/partners/addPartner.jsx'
 import Transaction from './pages/dashboard/transaction.jsx'
-import PartnerDetail from './pages/dashboard/partnerDetail.jsx'
+import PartnerDetail from './pages/dashboard/partners/partnerDetail.jsx'
 import PaymentAccount from './pages/dashboard/paymentAccount.jsx'
+import ChoosePartner from './pages/dashboard/partners/choosePartner.jsx'
+import ChooseSubPartner from './pages/dashboard/partners/chooseSubPartner.jsx'
+import PartnerPayment from './pages/dashboard/partnerPayment.jsx'
 
 
 function App() {
@@ -31,6 +34,12 @@ function App() {
           <Route index path='partner' element={<Partner/>} />
           <Route index path='add-partner' element={<AddPartner/>} />
           <Route index path='partner-detail' element={<PartnerDetail/>} />
+          <Route index path='choose-partner' element={<ChoosePartner/>} />
+            {/* Sub partner selection */}
+          <Route index path='choose-sub-partner' element={<ChooseSubPartner/>} />
+
+          <Route index path='partner-payment' element={<PartnerPayment/>} />
+
           <Route index path='transaction' element={<Transaction/>} />
           <Route index path='payment-account' element={<PaymentAccount/>} />
 

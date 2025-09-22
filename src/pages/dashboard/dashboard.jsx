@@ -1,5 +1,6 @@
 import React from "react";
 import stat from '../../assets/images/stat.png'
+import { useNavigate } from "react-router-dom";
 
 const trans = [
     {
@@ -136,6 +137,9 @@ const travels = [
 ]
 
 const Dashboard = () => {
+
+    const navigate = useNavigate()
+
     return(
         <React.Fragment>
 
@@ -158,15 +162,15 @@ const Dashboard = () => {
                 <div style={{backgroundColor:'#10B98126' ,padding:10 ,borderRadius:10}}>
                     <span>Etat de versement</span>
                     <div style={{display:'flex' ,justifyContent:'space-evenly'}}>
-                        <div style={{ color:'green',display:'flex' ,flexDirection:'column', alignItems:'center'}}>
+                        <div  onClick={()=>navigate('/dashboard/choose-partner')} style={{ color:'green',display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
                             <span>📰</span>
                             <span>Initier</span>
                         </div>
-                        <div style={{display:'flex' ,flexDirection:'column', alignItems:'center'}}>
+                        <div style={{display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
                             <span>📃</span>
                             <span>Ordonner</span>
                         </div>
-                        <div style={{display:'flex' ,flexDirection:'column', alignItems:'center'}}>
+                        <div style={{display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
                             <span>🏦</span>
                             <span>Valider</span>
                         </div>

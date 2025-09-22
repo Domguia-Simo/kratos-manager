@@ -1,5 +1,5 @@
 import React from "react";
-
+import back from '../../assets/images/arrow_left_alt.png'
 import mtn from '../../assets/images/mtnMoney.jpg'
 import orange from '../../assets/images/orangeMoney.jpg'
 import { useNavigate } from "react-router-dom";
@@ -163,7 +163,7 @@ const Transaction = () => {
         <React.Fragment>
             <div style={{padding:10, display:'flex', flexDirection:'column', gap:30}} >
                 <div style={{display:'flex', justifyContent:'space-between', alignItems:'center'}}>
-                    <span style={{cursor:'pointer'}} onClick={()=>navigate(-1)} >back</span>
+                    <span style={{cursor:'pointer'}} onClick={()=>navigate(-1)} >  </span>
                     <h3>Historique des reversements</h3>
                     <span><button className="auth-btn" > 💾 Telecharger </button></span>
                 </div>
@@ -185,7 +185,7 @@ const Transaction = () => {
                         <tbody>
                         {
                             trans.map((tran ,idx) => {
-                                console.log(tran.mode);
+                                // console.log(tran.mode);
                                 
                                 return(
                                     <tr key={idx}>

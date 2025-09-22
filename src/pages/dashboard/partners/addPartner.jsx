@@ -1,10 +1,15 @@
 import React from "react";
+import back from '../../../assets/images/arrow_left_alt.png'
+import { useNavigate } from "react-router-dom";
 
 const AddPartner = () => {
+    
+    const navigate = useNavigate()
+    
     return(
         <React.Fragment>
                 <br/>
-            <span style={{padding:'40px'}}  >back</span>
+            <span style={{padding:'40px' ,cursor:'pointer'}} onClick={()=>navigate(-1)} > <img src={back} alt="" /> </span>
             <div className="partner-body">
                 <div className="form-container">
                     <span className="title" > <span style={{borderBottom:'solid 5px #10B981'}}>Ajout</span>er un system partenaire</span>

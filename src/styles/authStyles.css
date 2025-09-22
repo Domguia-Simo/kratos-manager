@@ -2,6 +2,10 @@
     color: #10B981;
 }
 
+@font-face {
+    font-family: technoma;
+    src: url('../assets/font/Technoma.otf');
+}
 .auth-header-container{
     border-bottom:solid 3px rgba(0,0,0,0.1);
     display: flex;
@@ -9,6 +13,10 @@
     padding: 10px 20px;
     background-color: white;
     align-items: center;
+    font-family: technoma;
+}
+.auth-header-container div:first-child{
+    font-size: x-large;
 }
 
 .header-option{
