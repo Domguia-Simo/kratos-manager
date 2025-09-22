@@ -14,6 +14,8 @@ import PaymentAccount from './pages/dashboard/paymentAccount.jsx'
 import ChoosePartner from './pages/dashboard/partners/choosePartner.jsx'
 import ChooseSubPartner from './pages/dashboard/partners/chooseSubPartner.jsx'
 import PartnerPayment from './pages/dashboard/partnerPayment.jsx'
+import PendingTransaction from './pages/dashboard/pendingTransactions.jsx'
+import ConsultTransaction from './pages/dashboard/consultTransaction.jsx'
 
 
 function App() {
@@ -35,12 +37,16 @@ function App() {
           <Route index path='add-partner' element={<AddPartner/>} />
           <Route index path='partner-detail' element={<PartnerDetail/>} />
           <Route index path='choose-partner' element={<ChoosePartner/>} />
-            {/* Sub partner selection */}
+
           <Route index path='choose-sub-partner' element={<ChooseSubPartner/>} />
 
           <Route index path='partner-payment' element={<PartnerPayment/>} />
 
           <Route index path='transaction' element={<Transaction/>} />
+          <Route index path='pending-transactions' element={<PendingTransaction/>} />
+          <Route index path='transaction-consultation/:id' element={<ConsultTransaction/>} />
+
+
           <Route index path='payment-account' element={<PaymentAccount/>} />
 
         </Route>

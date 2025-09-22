@@ -87,7 +87,7 @@ const PartnerPayment = () => {
                             }
     
                             <div className={styles.btnContainer}>
-                                <button className={styles.cancel}>Annuler</button>
+                                <button onClick={()=>navigate(-1)} className={styles.cancel}>Annuler</button>
                                 <button className={styles.validate}>Initier reversement</button>
                             </div>
     

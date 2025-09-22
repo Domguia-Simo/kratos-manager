@@ -166,7 +166,7 @@ const Dashboard = () => {
                             <span>📰</span>
                             <span>Initier</span>
                         </div>
-                        <div style={{display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
+                        <div  onClick={()=>navigate('/dashboard/pending-transactions')} style={{display:'flex' ,flexDirection:'column', alignItems:'center', cursor:'pointer'}}>
                             <span>📃</span>
                             <span>Ordonner</span>
                         </div>
